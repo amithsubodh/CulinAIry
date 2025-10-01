@@ -1,0 +1,42 @@
+{
+    "title": "Mutton Biryani",
+    "description": "A rich and aromatic biryani made with marinated mutton, basmati rice, and fragrant spices.",
+    "ingredients": [
+      "500g Mutton (bone-in pieces)",
+      "2 cups Basmati Rice",
+      "1 cup Yogurt",
+      "2 Onions (thinly sliced)",
+      "2 Tomatoes (chopped)",
+      "1 tbsp Ginger-Garlic Paste",
+      "2 tsp Biryani Masala",
+      "1 tsp Turmeric Powder",
+      "1 tsp Red Chili Powder",
+      "1 tsp Garam Masala",
+      "Salt to taste",
+      "Fresh Coriander Leaves",
+      "Mint Leaves",
+      "4 tbsp Oil or Ghee",
+      "Whole spices (bay leaf, cloves, cardamom, cinnamon)"
+    ],
+    "instructions": [
+      "Soak basmati rice for 30 minutes and cook until 70% done. Drain and keep aside.",
+      "Marinate mutton with yogurt, turmeric, chili powder, and salt. Rest for at least 1 hour.",
+      "Heat oil or ghee in a large pot. Add whole spices and sliced onions. Fry until golden brown.",
+      "Add ginger-garlic paste and sauté until raw smell disappears.",
+      "Add chopped tomatoes and cook until soft.",
+      "Add marinated mutton and cook until it is 80% done.",
+      "Layer the partially cooked rice over the mutton in the pot.",
+      "Top with chopped coriander, mint, and a sprinkle of garam masala.",
+      "Cover the pot with a tight lid or seal with dough and cook on low flame for 25–30 minutes (dum cooking).",
+      "Serve hot with raita or salan."
+    ],
+    "cookingTime": 45,
+    "difficulty": "Hard",
+    "servings": 4,
+    "imageUrl": "https://example.com/images/mutton-biryani.jpg",
+    "category": "Dinner",
+    "cuisine": "Indian",
+    "prepTime": 25,
+    "totalTime": 70
+  }
+  
